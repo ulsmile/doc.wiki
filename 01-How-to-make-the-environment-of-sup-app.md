@@ -8,9 +8,7 @@
 ##１docker、docker-composeを使えるようにしておく
 
 ##2 gitから環境構築用ディレクトリをcloneしてくる
-ローカルホスト上に
-wasepa_devディレクトリを作っておいてください。
-作成したディレクトリに移動して
+ローカルホスト上の適当な作業スペースに移動して
 
 `git clone https://github.com/sivertigo/wasepa_dev.git`
 
