@@ -28,3 +28,4 @@ wasepa_devディレクトリを作っておいてください。
 /usr/src/wasepa_app/rails_sample
 の上になります。
 
+（編集中ですが、railsとmongoのサーバーを同時にたてるのはできます）
