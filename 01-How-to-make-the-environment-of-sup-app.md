@@ -5,7 +5,7 @@
 ディレクトリ構成はこんな感じ
 
 .<br>
-├── Dockerfile<br>
+├── Dockerfile（今回はイメージをすでに作ってあるため、Dockerfileは不要だが一応残してある。）<br>
 ├── Gemfile<br>
 ├── Gemfile.lock<br>
 ├── docker-compose.yml<br>
