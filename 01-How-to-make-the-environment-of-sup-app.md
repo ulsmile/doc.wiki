@@ -76,7 +76,8 @@ http://docs.docker.jp/compose/reference/docker-compose.html
 * docker-compose down #立ち上げたコンテナたちをまとめて削除
 
 * docker-compose run --rm [service_name] [command] #指定した名前のサービスのコンテナに対し、コマンドを試す
-例：`docker-compose run web ping db`
+<br>例：`docker-compose run web ping db`
 > ![スクリーンショット 2016-11-25 16.25.19.png](https://qiita-image-store.s3.amazonaws.com/0/117369/2a399e7b-e78e-3400-3367-1ec718717477.png "スクリーンショット 2016-11-25 16.25.19.png")
-例２：`docker-compose run --rm web rails g scaffold master`
+
+<br>例２：`docker-compose run --rm web rails g scaffold master`
 とか。
