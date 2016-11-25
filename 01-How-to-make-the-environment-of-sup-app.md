@@ -3,12 +3,13 @@
 `git clone https://github.com/ulsmile/docker_compose_files.git`
 
 ディレクトリ構成はこんな感じ
-.
-├── Dockerfile
-├── Gemfile
-├── Gemfile.lock
-├── docker-compose.yml
-└── wasepa_app
+
+.<br>
+├── Dockerfile<br>
+├── Gemfile<br>
+├── Gemfile.lock<br>
+├── docker-compose.yml<br>
+└── wasepa_app<br>
 
 
 
