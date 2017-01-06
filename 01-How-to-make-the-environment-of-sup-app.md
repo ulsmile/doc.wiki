@@ -74,9 +74,10 @@ http://docs.docker.jp/compose/reference/docker-compose.html
 > ![スクリーンショット 2016-11-25 16.26.12.png](https://qiita-image-store.s3.amazonaws.com/0/117369/f6d992bc-323e-e8ba-78fa-b71eaf00494d.png "スクリーンショット 2016-11-25 16.26.12.png")
 
 * docker-compose down #立ち上げたコンテナたちをまとめて削除
+コンテナを削除するときにはこれを使うとpidファイルも残らずすっきり。
 
 * docker-compose run --rm [service_name] [command] #指定した名前のサービスのコンテナに対し、コマンドを試す
-<br>例：`docker-compose run web ping db`
+<br>例：`docker-compose run　--rm web ping db`
 > ![スクリーンショット 2016-11-25 16.25.19.png](https://qiita-image-store.s3.amazonaws.com/0/117369/2a399e7b-e78e-3400-3367-1ec718717477.png "スクリーンショット 2016-11-25 16.25.19.png")
 
 <br>例２：`docker-compose run --rm web rails g scaffold master`
