@@ -1,13 +1,17 @@
 ### file
-- template_json
+- ~~template_json~~
 
-- generated_json10
+- ~~generated_json10~~
 
-json file
+- demo_data.json
 
-have 10 documents
+json file have 10×10 documents
 
-- mongo.rb
+- ~~mongo.rb~~
+
+- mongo_new.rb
+
+- mongo_master.rb
 
 insert document
 
@@ -28,9 +32,12 @@ use template_json on this site
 #### insert document
 
 ```
-ruby mongo.rb generated_json10
+~~ruby mongo.rb generated_json10~~
 ```
 
+```
+ruby mongo_new.rb demo_data.json
+```
 
 #### delete document
 example
